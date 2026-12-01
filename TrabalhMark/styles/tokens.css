@@ -1,0 +1,195 @@
+:root {
+  /* Core Slate Surface Hierarchy (Wireframe Reference Palette) */
+  --bg-deep: #2B333B;
+  --bg-primary: #323B44;
+  --bg-surface: #3A444E;
+  --bg-elevated: #46515D;
+  --bg-card: #525D69;
+  --bg-card-hover: #5A6673;
+
+  /* Accent & CTA Tokens */
+  --accent-blue: #4F80B0;
+  --accent-blue-hover: #5E91C4;
+  --accent-ice: #8BB3D9;
+  --cta-white: #FFFFFF;
+  --cta-white-text: #2B333B;
+
+  /* Typography Colors */
+  --text-primary: #F2F5F8;
+  --text-secondary: #B5BFC9;
+  --text-muted: #84909D;
+
+  /* Structural Hairlines & Elevation */
+  --border-subtle: rgba(255, 255, 255, 0.10);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --shadow-soft: 0 10px 28px rgba(15, 20, 26, 0.28);
+  --shadow-card: 0 4px 14px rgba(15, 20, 26, 0.18);
+
+  /* Matte Harmonized Semantic Colors */
+  --status-ok: #4EA87A;
+  --status-ok-bg: rgba(78, 168, 122, 0.14);
+  --status-warn: #D9A441;
+  --status-warn-bg: rgba(217, 164, 65, 0.15);
+  --status-err: #D45D5D;
+  --status-err-bg: rgba(212, 93, 93, 0.15);
+
+  /* Radii & Spacing */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-pill: 9999px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-deep);
+  color: var(--text-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom subtle scrollbars matching slate aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-deep);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--bg-elevated);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--bg-card);
+}
+
+/* Reference-inspired component utilities */
+.ms-panel {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+}
+
+.ms-panel-elevated {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+}
+
+.ms-card-slate {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+}
+
+.ms-display-title {
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--text-primary);
+}
+
+.ms-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.ms-btn-pill-white {
+  background-color: var(--cta-white);
+  color: var(--cta-white-text);
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+  transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+.ms-btn-pill-white:hover {
+  background-color: #E8EDF2;
+  transform: translateY(-1px);
+}
+
+.ms-btn-blue {
+  background-color: var(--accent-blue);
+  color: #FFFFFF;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  transition: background-color 0.15s ease, opacity 0.15s ease;
+}
+.ms-btn-blue:hover:not(:disabled) {
+  background-color: var(--accent-blue-hover);
+}
+.ms-btn-blue:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.ms-input {
+  background-color: var(--bg-deep);
+  color: var(--text-primary);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.ms-input:focus {
+  outline: none;
+  border-color: var(--accent-ice);
+  box-shadow: 0 0 0 2px rgba(139, 179, 217, 0.22);
+}
+
+.ms-input-light {
+  background-color: #FFFFFF;
+  color: #2B333B;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: var(--radius-sm);
+}
+.ms-input-light::placeholder {
+  color: #6B7785;
+}
+.ms-input-light:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(79, 128, 176, 0.4);
+}
+
+/* Numbered circle badge from reference checklist */
+.ms-step-circle {
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background-color: #FFFFFF;
+  color: var(--bg-deep);
+  font-size: 11px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Subtle architectural grid background for Hero & Login */
+.ms-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ms-animate-in {
+  animation: fadeSlideIn 0.2s ease-out;
+}

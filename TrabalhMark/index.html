@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marketing Studio OS — Agência de Marketing Autónoma</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'system-ui', 'sans-serif'],
+            },
+            colors: {
+              slateDeep: '#2B333B',
+              slatePrimary: '#323B44',
+              slateSurface: '#3A444E',
+              slateElevated: '#46515D',
+              slateCard: '#525D69',
+              steelBlue: '#4F80B0',
+              steelIce: '#8BB3D9',
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="./styles/tokens.css" />
+  </head>
+  <body class="bg-[#2B333B] text-[#F2F5F8] antialiased selection:bg-[#4F80B0] selection:text-white">
+    <div id="root">
+      <div class="min-h-screen flex items-center justify-center bg-[#2B333B] text-[#B5BFC9] text-sm">
+        Inicializando Marketing Studio OS...
+      </div>
+    </div>
+
+    <!-- Core Runtime Dependencies (Offline-Capable Logic, Zero External AI APIs) -->
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+    <!-- HTM + Safe Lucide Icon Wrapper -->
+    <script src="./js/lib/htm.js"></script>
+
+    <!-- Utilities & Seed Data -->
+    <script src="./js/utils/id.js"></script>
+    <script src="./js/utils/crypto.js"></script>
+    <script src="./js/data/seed.js"></script>
+    <script src="./js/utils/storage.js"></script>
+
+    <!-- Zero-Token Local Engines -->
+    <script src="./js/engines/crmEngine.js"></script>
+    <script src="./js/engines/copyEngine.js"></script>
+    <script src="./js/engines/mediaCanvas.js"></script>
+    <script src="./js/engines/auditEngine.js"></script>
+
+    <!-- Shared UI Components -->
+    <script src="./js/components/UI.js"></script>
+
+    <!-- Application Modules -->
+    <script src="./js/modules/Dashboard.js"></script>
+    <script src="./js/modules/Catalog.js"></script>
+    <script src="./js/modules/CRM.js"></script>
+    <script src="./js/modules/CopyStudio.js"></script>
+    <script src="./js/modules/MediaEditor.js"></script>
+    <script src="./js/modules/CampaignManager.js"></script>
+    <script src="./js/modules/Auditor.js"></script>
+
+    <!-- App Root -->
+    <script src="./js/app.js"></script>
+  </body>
+</html>
