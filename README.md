@@ -1,8 +1,8 @@
 # TrabalhoMarKteing
 
 Integrantes
-* 1. André Gustavo 
-* 2. Daniel Barbosa 
-* 3. Artur Rodrigues
-* 4. João Victor Rosado
-* 5. Marcus Victor Lopes
+* 1. ANDRÉ GUSTAVO SILVA LOPES 
+* 2. DANIEL BARBOSA DA SILVA JUNIOR
+* 3. ARTUR RODRIGUES FERREIRA NETO
+* 4. MARCUS VICTOR LOPES FERNANDES LIRA
+* 5. JOÃO VICTOR ROSADO HOLANDA FERREIRA (NÃO CONTRIBUIU PARA O PROJETO)
